@@ -339,3 +339,156 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+/* ==========================================
+   ACTIVIDAD 6 - FORMULARIO REPORTAR
+========================================== */
+
+/* CONTENEDOR DEL FORMULARIO */
+.form-section {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* FORMULARIO */
+.rescue-form {
+    width: 100%;
+    margin-top: 25px;
+}
+
+/* GRUPOS */
+.form-group {
+    border: 1px solid #d9e2df;
+    border-radius: 10px;
+    padding: 25px;
+    min-width: 0;
+}
+
+.form-group legend,
+.urgency-group legend {
+    font-weight: bold;
+    color: #287a62;
+    padding: 0 8px;
+}
+
+/* CAMPOS */
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+.form-field label {
+    font-weight: 600;
+    color: #263238;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5d1;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 15px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+.form-field textarea {
+    resize: vertical;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    outline: none;
+    border-color: #287a62;
+    box-shadow: 0 0 0 3px rgba(40, 122, 98, 0.18);
+}
+
+/* URGENCIA */
+.urgency-group {
+    border: 1px solid #d9e2df;
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 22px;
+    min-width: 0;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0;
+}
+
+.radio-option input {
+    accent-color: #287a62;
+    width: 17px;
+    height: 17px;
+}
+
+.radio-option label {
+    cursor: pointer;
+}
+
+/* BOTONES */
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 22px;
+}
+
+.form-actions button {
+    cursor: pointer;
+    min-height: 44px;
+}
+
+/* TABLETS */
+@media screen and (max-width: 900px) {
+    .form-section {
+        width: 95%;
+        padding: 24px;
+    }
+}
+
+/* MOVILES */
+@media screen and (max-width: 767px) {
+
+    .form-section {
+        width: 100%;
+        padding: 18px;
+        margin: 15px auto;
+    }
+
+    .form-group {
+        padding: 15px;
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+        font-size: 16px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-actions button {
+        width: 100%;
+    }
+
+    .urgency-group {
+        padding: 12px;
+    }
+}
