@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="es">
 <head>
@@ -5,95 +6,135 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Listado demostrativo de casos de rescate animal.">
   <title>Rescates registrados | Rescate y Adopción Animal</title>
+  <link rel="stylesheet" href="design-system/css/styles.css">
 </head>
 <body>
-  <header>
-    <h1>Sistema de Control de Rescate y Adopción Animal</h1>
-    <p>Listado de casos registrados</p>
+
+  <header class="main-header">
+    <div class="container">
+      <h1>Sistema de Control de Rescate y Adopción Animal</h1>
+      <p>Listado de casos registrados</p>
+    </div>
   </header>
 
-  <nav aria-label="Navegación principal">
-    <ul>
+  <nav class="main-nav" aria-label="Navegación principal">
+    <ul class="nav-list">
       <li><a href="index.html">Inicio</a></li>
       <li><a href="reportar.html">Reportar un rescate</a></li>
       <li><a href="rescates.html" aria-current="page">Consultar rescates</a></li>
     </ul>
   </nav>
 
-  <main>
-    <section aria-labelledby="titulo-listado">
+  <main class="container dashboard">
+
+    <section class="section" aria-labelledby="titulo-listado">
       <h2 id="titulo-listado">Casos de rescate</h2>
-      <p>La siguiente tabla contiene registros ficticios utilizados exclusivamente para demostrar la organización semántica de los datos.</p>
+      <p>
+        La siguiente tabla contiene registros ficticios utilizados
+        exclusivamente para demostrar la organización semántica de los datos.
+      </p>
 
-      <table>
-        <caption>Listado demostrativo de animales reportados</caption>
-        <thead>
-          <tr>
-            <th scope="col">Código</th>
-            <th scope="col">Caso / Animal</th>
-            <th scope="col">Especie</th>
-            <th scope="col">Ubicación</th>
-            <th scope="col">Urgencia</th>
-            <th scope="col">Estado</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">RES-001</th>
-            <td>Max - perro encontrado</td>
-            <td>Perro</td>
-            <td>Portoviejo, sector centro</td>
-            <td>Alta</td>
-            <td>Rescatado</td>
-          </tr>
-          <tr>
-            <th scope="row">RES-002</th>
-            <td>Luna - gata herida</td>
-            <td>Gato</td>
-            <td>Portoviejo, sector norte</td>
-            <td>Media</td>
-            <td>En tratamiento</td>
-          </tr>
-          <tr>
-            <th scope="row">RES-003</th>
-            <td>Ave silvestre encontrada</td>
-            <td>Fauna silvestre</td>
-            <td>Zona rural</td>
-            <td>Alta</td>
-            <td>En tratamiento</td>
-          </tr>
-          <tr>
-            <th scope="row">RES-004</th>
-            <td>Rocky - perro recuperado</td>
-            <td>Perro</td>
-            <td>Portoviejo, sector sur</td>
-            <td>Baja</td>
-            <td>En adopción</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="table-responsive">
+        <table class="rescue-table">
+          <caption>Listado demostrativo de animales reportados</caption>
+          <thead>
+            <tr>
+              <th scope="col">Código</th>
+              <th scope="col">Caso / Animal</th>
+              <th scope="col">Especie</th>
+              <th scope="col">Ubicación</th>
+              <th scope="col">Urgencia</th>
+              <th scope="col">Estado</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <th scope="row" data-label="Código">RES-001</th>
+              <td data-label="Caso / Animal">Max - perro encontrado</td>
+              <td data-label="Especie">Perro</td>
+              <td data-label="Ubicación">Portoviejo, sector centro</td>
+              <td data-label="Urgencia">
+                <span class="badge badge-danger">Alta</span>
+              </td>
+              <td data-label="Estado">
+                <span class="badge badge-success">Rescatado</span>
+              </td>
+            </tr>
+
+            <tr>
+              <th scope="row" data-label="Código">RES-002</th>
+              <td data-label="Caso / Animal">Luna - gata herida</td>
+              <td data-label="Especie">Gato</td>
+              <td data-label="Ubicación">Portoviejo, sector norte</td>
+              <td data-label="Urgencia">
+                <span class="badge badge-warning">Media</span>
+              </td>
+              <td data-label="Estado">
+                <span class="badge badge-warning">En tratamiento</span>
+              </td>
+            </tr>
+
+            <tr>
+              <th scope="row" data-label="Código">RES-003</th>
+              <td data-label="Caso / Animal">Ave silvestre encontrada</td>
+              <td data-label="Especie">Fauna silvestre</td>
+              <td data-label="Ubicación">Zona rural</td>
+              <td data-label="Urgencia">
+                <span class="badge badge-danger">Alta</span>
+              </td>
+              <td data-label="Estado">
+                <span class="badge badge-warning">En tratamiento</span>
+              </td>
+            </tr>
+
+            <tr>
+              <th scope="row" data-label="Código">RES-004</th>
+              <td data-label="Caso / Animal">Rocky - perro recuperado</td>
+              <td data-label="Especie">Perro</td>
+              <td data-label="Ubicación">Portoviejo, sector sur</td>
+              <td data-label="Urgencia">
+                <span class="badge badge-success">Baja</span>
+              </td>
+              <td data-label="Estado">
+                <span class="badge badge-success">En adopción</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
-    <section aria-labelledby="estados">
+    <section class="section" aria-labelledby="estados">
       <h2 id="estados">Descripción de los estados</h2>
-      <article>
-        <h3>Rescatado</h3>
-        <p>El animal fue localizado y puesto bajo resguardo.</p>
-      </article>
-      <article>
-        <h3>En tratamiento</h3>
-        <p>El animal recibe valoración o atención veterinaria.</p>
-      </article>
-      <article>
-        <h3>En adopción</h3>
-        <p>El animal está en condiciones de iniciar un proceso de adopción.</p>
-      </article>
+
+      <div class="states-grid">
+        <article class="state-card">
+          <h3>Rescatado</h3>
+          <p>El animal fue localizado y puesto bajo resguardo.</p>
+          <span class="badge badge-success">Rescatado</span>
+        </article>
+
+        <article class="state-card">
+          <h3>En tratamiento</h3>
+          <p>El animal recibe valoración o atención veterinaria.</p>
+          <span class="badge badge-warning">En tratamiento</span>
+        </article>
+
+        <article class="state-card">
+          <h3>En adopción</h3>
+          <p>El animal está en condiciones de iniciar un proceso de adopción.</p>
+          <span class="badge badge-success">En adopción</span>
+        </article>
+      </div>
     </section>
+
   </main>
 
-  <footer>
+  <footer class="main-footer">
     <p>Universidad Técnica de Manabí | Desarrollo de Sistemas Informáticos</p>
     <p>Prototipo académico de Rescate y Adopción Animal.</p>
   </footer>
+
 </body>
 </html>
