@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design System - Rescate Animal</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <h1>🐾 Sistema de Rescate y Adopción Animal</h1>
+            <p>Biblioteca de componentes UI - Design System</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Presentación -->
+        <section class="section">
+            <h2>Design System</h2>
+            <p>
+                Esta biblioteca contiene los componentes visuales
+                reutilizables del Sistema de Control de Rescate y
+                Adopción Animal.
+            </p>
+        </section>
+
+        <!-- Botones -->
+        <section class="section">
+            <h2>1. Botones</h2>
+            <p>Componentes para ejecutar acciones dentro del sistema.</p>
+
+            <div class="component-group">
+                <button class="btn btn-primary">Registrar animal</button>
+                <button class="btn btn-secondary">Cancelar</button>
+                <button class="btn btn-danger">Eliminar registro</button>
+            </div>
+        </section>
+
+        <!-- Formularios -->
+        <section class="section">
+            <h2>2. Formularios</h2>
+            <p>Campos para registrar información de los animales.</p>
+
+            <form class="form-container">
+                <div class="form-group">
+                    <label for="nombre">Nombre del animal</label>
+                    <input type="text" id="nombre"
+                        placeholder="Ingrese el nombre">
+                </div>
+
+                <div class="form-group">
+                    <label for="especie">Especie</label>
+                    <select id="especie">
+                        <option value="">Seleccione una especie</option>
+                        <option value="perro">Perro</option>
+                        <option value="gato">Gato</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="responsable">Responsable</label>
+                    <input type="text" id="responsable"
+                        placeholder="Nombre del responsable">
+                </div>
+
+                <div class="form-group">
+                    <label for="descripcion">Descripción del caso</label>
+                    <textarea id="descripcion"
+                        placeholder="Describa la situación del animal"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Guardar información
+                </button>
+            </form>
+        </section>
+
+        <!-- Tarjetas -->
+        <section class="section">
+            <h2>3. Tarjetas (Cards)</h2>
+            <p>Representación visual de los animales registrados.</p>
+
+            <div class="cards-container">
+                <article class="animal-card">
+                    <div class="animal-image">🐶</div>
+                    <div class="animal-info">
+                        <h3>Luna</h3>
+                        <p><strong>Especie:</strong> Perro</p>
+                        <p><strong>Edad:</strong> 2 años</p>
+                        <p><strong>Responsable:</strong> María López</p>
+                        <span class="badge badge-success">
+                            En adopción
+                        </span>
+                    </div>
+                </article>
+
+                <article class="animal-card">
+                    <div class="animal-image">🐱</div>
+                    <div class="animal-info">
+                        <h3>Simba</h3>
+                        <p><strong>Especie:</strong> Gato</p>
+                        <p><strong>Edad:</strong> 1 año</p>
+                        <p><strong>Responsable:</strong> Carlos Pérez</p>
+                        <span class="badge badge-warning">
+                            En tratamiento
+                        </span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Alertas -->
+        <section class="section">
+            <h2>4. Alertas y Badges</h2>
+            <p>Indicadores visuales de urgencia y estado de los casos.</p>
+
+            <div class="component-group">
+                <span class="badge badge-danger">Urgencia alta</span>
+                <span class="badge badge-warning">Urgencia media</span>
+                <span class="badge badge-success">Urgencia baja</span>
+            </div>
+
+            <div class="alerts-container">
+                <div class="alert alert-success">
+                    El animal ha sido registrado correctamente.
+                </div>
+
+                <div class="alert alert-warning">
+                    El caso requiere seguimiento veterinario.
+                </div>
+
+                <div class="alert alert-danger">
+                    Atención: se requiere intervención urgente.
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>
+            Design System - Sistema de Rescate y Adopción Animal
+        </p>
+        <p>Actividad #5 - Desarrollo de Interfaces Web</p>
+    </footer>
+
+</body>
+</html>
