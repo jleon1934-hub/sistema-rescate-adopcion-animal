@@ -339,3 +339,197 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+/* ==========================================
+   ACTIVIDAD 6 - DASHBOARD RESPONSIVE
+========================================== */
+
+/* NAVEGACION PRINCIPAL */
+.main-nav {
+    background-color: var(--color-primary-dark);
+    padding: 12px 0;
+}
+
+.nav-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-list a {
+    display: block;
+    color: var(--color-white);
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: var(--radius-small);
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.nav-list a:hover,
+.nav-list a:focus-visible,
+.nav-list a[aria-current="page"] {
+    background-color: var(--color-primary);
+    outline-offset: 3px;
+}
+
+/* CONTENEDOR DEL DASHBOARD */
+.dashboard {
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+
+/* SECCION DE BIENVENIDA */
+.welcome-section {
+    border-left: 5px solid var(--color-primary);
+}
+
+/* DISTRIBUCION CON CSS GRID */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 20px;
+}
+
+/* TARJETAS DE RESUMEN */
+.stat-card {
+    background-color: var(--color-white);
+    border-radius: var(--radius-medium);
+    padding: 22px;
+    text-align: center;
+    box-shadow: var(--shadow-card);
+    border: 1px solid var(--color-border);
+    transition: transform 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-icon {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.stat-card h3 {
+    font-size: 16px;
+    color: var(--color-text);
+}
+
+.stat-number {
+    font-size: 32px;
+    font-weight: bold;
+    color: var(--color-primary);
+    margin: 8px 0;
+}
+
+.data-note {
+    color: var(--color-muted);
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+/* ACCIONES CON FLEXBOX */
+.actions-grid {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.action-card {
+    flex: 1 1 250px;
+    background-color: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-medium);
+    padding: 22px;
+}
+
+.action-card h3 {
+    color: var(--color-primary);
+}
+
+.action-card .btn {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* INFORMACION */
+.dashboard aside h2 {
+    margin-top: 0;
+}
+
+/* TABLETS */
+@media screen and (max-width: 900px) {
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* DISPOSITIVOS MOVILES */
+@media screen and (max-width: 767px) {
+
+    .main-header {
+        padding: 22px 12px;
+    }
+
+    .main-header h1 {
+        font-size: 21px;
+    }
+
+    .main-nav {
+        padding: 10px;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 5px;
+    }
+
+    .nav-list a {
+        text-align: center;
+        width: 100%;
+    }
+
+    .dashboard {
+        width: 94%;
+        padding-top: 15px;
+    }
+
+    .section {
+        padding: 18px;
+        margin: 18px 0;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .actions-grid {
+        flex-direction: column;
+    }
+
+    .action-card {
+        width: 100%;
+    }
+
+    .action-card .btn {
+        display: block;
+        width: 100%;
+    }
+
+    .main-footer {
+        font-size: 13px;
+        padding: 18px 10px;
+    }
+}
